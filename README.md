@@ -35,6 +35,9 @@ Set `CYPHER_EXPORT_DIR` to use another export folder. Use the numbered main menu
 
 The vault is one authenticated encrypted file. Record passwords add a separate layer, and classical ciphers or encodings are workbench features rather than a substitute for vault encryption. Emergency wipe deletes an unlocked vault after one `y/N` confirmation.
 
+## Why?
+I had originally built the framework when making a project in early January, I simply decided to finish it should it bring any use to anyone, also just fun to make!
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
