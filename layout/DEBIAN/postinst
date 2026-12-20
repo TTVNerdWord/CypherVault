@@ -1,0 +1,3 @@
+#!/bin/sh
+echo "Cypher Vault installed. In NewTerm 3, run: cyphervault"
+exit 0

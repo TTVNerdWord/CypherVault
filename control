@@ -1,0 +1,12 @@
+Package: com.nerdword.cyphervault
+Name: Cypher Vault
+Version: 2.2.0
+Architecture: iphoneos-arm64
+Author: NerdWord <nerdwordtwitch@gmail.com>
+Maintainer: NerdWord <nerdwordtwitch@gmail.com>
+Depends: python3
+Section: Security
+Description: Secure offline text vault and cipher workbench for NewTerm 3.
+ Stores encrypted text entries in one authenticated vault file. Supports
+ optional per-record passwords, folders, single-use entries, audit history,
+ classical ciphers, and encodings. The same Python core runs on Windows CMD.

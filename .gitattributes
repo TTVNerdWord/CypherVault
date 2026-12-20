@@ -1,0 +1,4 @@
+# Keep shell scripts and package metadata safe to edit on Windows.
+* text=auto eol=lf
+*.deb binary
+*.png binary

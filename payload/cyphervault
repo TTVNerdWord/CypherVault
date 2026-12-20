@@ -1,0 +1,8 @@
+#!/var/jb/bin/sh
+for py in /var/jb/usr/bin/python3 /var/jb/usr/local/bin/python3 /var/jb/bin/python3 /usr/bin/python3; do
+    if [ -x "$py" ]; then
+        exec "$py" /var/jb/usr/local/share/cyphervault/CypherVault.py "$@"
+    fi
+done
+printf '%s\n' 'Cypher Vault needs Python 3.8 or newer. Install it with: apt install python3' >&2
+exit 127
